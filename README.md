@@ -1,5 +1,6 @@
-<p align="center"> $\large\color{#11dcc8}{\textsf{you're telling me a shrimp fried this rice???}}$
-<div align="center"><img width="150" height="20" alt="v5" src="https://github.com/user-attachments/assets/faa89044-4bad-4a29-9fd5-0b78bf534dd9" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Caveat&duration=2000&pause=66&color=0F8A7E&center=true&width=435&lines=I'm+like+a+star%2C;I'm+burnin'+out+fast!;I+try+to+shine%2C;but+it's+never+gonna+last!)](https://git.io/typing-svg) <div align="center">
+<p align="center"> <img width="65" height="66" alt="098bfe34" src="https://github.com/user-attachments/assets/7b00b7a1-944e-42ff-aa00-842ea390a510" />
+<p align="center"> <img width="150" height="20" alt="v5" src="https://github.com/user-attachments/assets/faa89044-4bad-4a29-9fd5-0b78bf534dd9" />
 <img width="150" height="20" alt="e71" src="https://github.com/user-attachments/assets/5c45ef98-d074-41dc-b24c-3313f35d2969" />
 <img width="150" height="20" alt="e103" src="https://github.com/user-attachments/assets/10d3ef78-bdd4-44eb-a4d5-6593fa238f33" />
 <img width="150" height="20" alt="e57" src="https://github.com/user-attachments/assets/34d90dd6-3272-4cdf-9d6f-fdfe7665c8ed" />
@@ -14,8 +15,7 @@
 <img width="24" height="24" alt="Saint_icon_(custom)" src="https://github.com/user-attachments/assets/a2d0c284-72bb-43d9-93eb-1e46862b42e8" />
 <p align="center">$\color{#0f8a7e}{\textsf{if you see me sitting around, don't be afraid to come by and say hello!!}}$
 <p align="center">$\color{#0f8a7e}{\textsf{i'm generally pretty friendly}}$
-<p align="center">$\color{#0f8a7e}{\textsf{crashout on me if i'm not responding}}$
-<p align="center">$\tiny\color{#0f8a7e}{\textsf{(that means whisper me)}}$
+<p align="center">$\color{#0f8a7e}{\textsf{whisper me if i'm not responding}}$
 <p align="center">$\color{#0f8a7e}{\textsf{i'm probably offtab, afk, or just generally busy!}}$
 <p align="center">$\color{#0f8a7e}{\textsf{don't take it personal if it takes a bit of time XP}}$
 <p align="center">$\color{#0f8a7e}{\textsf{oti, c+h freely unless it states anything otherwise in my pony name!}}$
@@ -79,6 +79,7 @@
 <img width="150" height="20" alt="c50" src="https://github.com/user-attachments/assets/e2bb6745-e4d7-45f6-9b78-1a8845556136" />
 <img width="150" height="20" alt="c40" src="https://github.com/user-attachments/assets/b4275ee0-2a8f-4871-94e7-e87017837e83" />
 <img width="150" height="20" alt="c39" src="https://github.com/user-attachments/assets/1553f3be-2490-4300-988d-af40b0bb1d34" />
+<img width="150" height="20" alt="377407fc" src="https://github.com/user-attachments/assets/d2faa2d4-5b80-4d77-8c60-b0af6eecb3c6" />
 
   
 <p align="center">$\tiny\color{#0f8a7e}{\textsf{that's all you're getting i'm getting a cramp in my wrist}}$
